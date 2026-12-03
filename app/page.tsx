@@ -21,7 +21,8 @@ export default function Home() {
     {
       id: 2,
       title: 'Wishes from Jay',
-      message: 'Have a good bday',
+      message: 'Dear Tashi, Thank you for being a good friend and being like a brother to me. I hope you have a great birthday! Your sister, Jay',
+      image: '/eclipsa-fanart-byjay.png',
     },
     {
       id: 3,
